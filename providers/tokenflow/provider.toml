@@ -1,0 +1,6 @@
+name = "TokenFlow"
+env = ["TOKENFLOW_API_KEY"]
+npm = "@ai-sdk/openai-compatible"
+opencodeai = "@opencode/ai/providers/openai-compatible"
+doc = "https://oneailab.cn/docs"
+api = "https://api.oneailab.cn/v1"

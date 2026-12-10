@@ -1,0 +1,10 @@
+# Sourced from TokenFlow's catalog (GET https://api.oneailab.cn/v1/models, pulled 2026-12-10); the file name is
+# the exact id the host accepts. `v2_only = true` keeps it out of the frozen v1 API (api.json).
+# `-local` marks a local or self-hosted deployment of GLM-5.3-Flash; no first-party Z.AI model code carries this
+# id. Facts follow `base_model`.
+schema = 2
+v2_only = true
+base_model = "zhipuai/glm-5.3-flash"
+
+[capabilities]
+reasoning = { supported = true }

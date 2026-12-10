@@ -1,0 +1,31 @@
+# Sourced from TokenFlow's catalog (GET https://api.oneailab.cn/v1/models, pulled 2026-12-10); the file name is the
+# exact id the host accepts. `v2_only = true` keeps it out of the frozen v1 API (api.json). No lab file describes the
+# bare `sensevoice` id, so its facts stay here: speech in, text out, no token limits on a transcription endpoint
+# (zero rather than measured, as on models/minimax/asr-1.0.toml). Modalities stay generic (`audio` / `text`) because
+# the host documents no audio formats for this id. The provider's default entry point is chat completions, so this
+# model declares its own API table.
+schema = 2
+v2_only = true
+type = "transcription"
+name = "SenseVoice"
+description = "Multilingual speech recognition model with language identification, emotion and audio-event detection"
+open_weights = true
+release_date = "2026-11"
+
+[modalities]
+input = ["audio"]
+output = ["text"]
+
+[capabilities]
+tools = { supported = false }
+reasoning = { supported = false }
+temperature = false
+top_p = false
+top_k = false
+
+[limit]
+context = 0
+output = 0
+
+[api.transcriptions]
+sdk = { aisdk = "none", opencodeai = "none" }

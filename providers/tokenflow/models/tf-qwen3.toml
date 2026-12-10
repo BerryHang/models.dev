@@ -1,0 +1,10 @@
+# Sourced from TokenFlow's catalog (GET https://api.oneailab.cn/v1/models, pulled 2026-12-10); the file name is
+# the exact id the host accepts. `v2_only = true` keeps it out of the frozen v1 API (api.json).
+# `tf-qwen3` is a TokenFlow-prefixed alias for a Qwen3-generation chat model; no first-party Alibaba model code
+# carries this id. Facts follow the closest published Qwen entry for the line in `base_model`.
+schema = 2
+v2_only = true
+base_model = "alibaba/qwen3.6-max-preview"
+
+[capabilities]
+reasoning = { supported = true }

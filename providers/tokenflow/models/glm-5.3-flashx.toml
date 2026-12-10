@@ -1,0 +1,11 @@
+# Sourced from TokenFlow's catalog (GET https://api.oneailab.cn/v1/models, pulled 2026-12-10); the file name is the
+# exact id the host accepts. `v2_only = true` keeps it out of the frozen v1 API (api.json): TokenFlow is a new host,
+# so publishing its catalog would change v1 without a maintainer-approved sourcing fix.
+# Model facts come from the lab file named in `base_model`; fields the host documents nothing about (cost, cache,
+# structured output, service tier) are left out rather than guessed.
+schema = 2
+v2_only = true
+base_model = "zhipuai/glm-5.3-flashx"
+
+[capabilities]
+reasoning = { supported = true }

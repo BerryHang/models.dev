@@ -1,0 +1,10 @@
+# Sourced from TokenFlow's catalog (GET https://api.oneailab.cn/v1/models, pulled 2026-12-10); the file name is the
+# exact id the host accepts. `v2_only = true` keeps it out of the frozen v1 API (api.json).
+# Model facts follow models/black-forest-labs/flux-3-image-klein.toml. The provider's default entry point is chat completions, so this
+# model declares its own API table.
+schema = 2
+v2_only = true
+base_model = "black-forest-labs/flux-3-image-klein"
+
+[api.images]
+sdk = { opencodeai = "@opencode/ai/providers/openai-compatible/images" }

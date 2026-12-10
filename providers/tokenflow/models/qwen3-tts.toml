@@ -1,0 +1,11 @@
+# Sourced from TokenFlow's catalog (GET https://api.oneailab.cn/v1/models, pulled 2026-12-10); the file name is the
+# exact id the host accepts. `v2_only = true` keeps it out of the frozen v1 API (api.json).
+# The host serves a Qwen text-to-speech generation; its facts follow models/alibaba/qwen-audio-3.1-tts-plus.toml, the
+# current catalog entry for that line (text in, audio out, no sampling parameters, no token limits on synthesis).
+# Output stays the generic `audio` because the host documents no codec for this id.
+schema = 2
+v2_only = true
+base_model = "alibaba/qwen-audio-3.1-tts-plus"
+
+[api.speech]
+sdk = { aisdk = "none", opencodeai = "none" }

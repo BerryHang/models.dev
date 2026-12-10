@@ -1,0 +1,10 @@
+# Sourced from TokenFlow's catalog (GET https://api.oneailab.cn/v1/models, pulled 2026-12-10); the file name is
+# the exact id the host accepts. `v2_only = true` keeps it out of the frozen v1 API (api.json).
+# No published lab, weights page or model card describes `magi-2`; the host serves it as an OpenAI-compatible chat
+# model, so the facts follow `base_model` on the same kind of surface.
+schema = 2
+v2_only = true
+base_model = "openai/gpt-6-sol"
+
+[capabilities]
+reasoning = { supported = true }
